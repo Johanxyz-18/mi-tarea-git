@@ -23,3 +23,15 @@ JavaScript  Básico
 -Mini simulador de Tetris en python  
 -Consultas y procedimientos SQL en Oracle  
 
+
+ Experiencia previa  
+- Proyectos académicos en SENATI  
+- Ejercicios prácticos con MVC, POO y bases de datos  
+- Retos individuales en programación  
+
+ Objetivos  
+Mejorar mis habilidades en backend con Python/Django  
+Aprender frontend con React  
+Desarrollar experiencia aplicando Scrum y metodologías ágiles 
+Convertirme en un **desarrollador fullstack  
+
